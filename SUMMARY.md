@@ -172,6 +172,8 @@
   * [Versão 8.6.1](historico-de-versoes/versao-8/versao-8.6.1.md)
   * [Versão 8.6.2](historico-de-versoes/versao-8/versao-8.6.2.md)
   * [Versão 8.7.0](historico-de-versoes/versao-8/versao-8.7.0.md)
+  * [Versão 8.7.1](historico-de-versoes/versao-8/versao-8.7.1.md)
+  * [Versão 8.8.0](historico-de-versoes/versao-8/versao-8.8.0.md)
 * [Versão 7](historico-de-versoes/versao-7/README.md)
   * [Versão 7.0.0](historico-de-versoes/versao-7/versao-7.0.0.md)
   * [Versão 7.1.0](historico-de-versoes/versao-7/versao-7.1.0.md)
