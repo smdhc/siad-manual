@@ -2,7 +2,7 @@
 
 * [SIAD](README.md)
 
-## Introdução
+## <i class="fa-angles-right">:angles-right:</i> Introdução
 
 * [O que é o SIAD?](introducao/o-que-e.md)
 * [Como surgiu o sistema?](introducao/como-surgiu-o-sistema.md)
@@ -11,7 +11,7 @@
 * [Quem pode acessar?](introducao/quem-pode-acessar.md)
 * [Contato e Suporte](introducao/contato-e-suporte.md)
 
-## Visão Geral <a href="#geral" id="geral"></a>
+## <i class="fa-eye">:eye:</i> Visão Geral <a href="#geral" id="geral"></a>
 
 * [Introdução](geral/introducao.md)
 * [Acesso ao sistema](geral/acesso.md)
@@ -20,7 +20,7 @@
 * [Comunicados](geral/comunicados.md)
 * [Manuais](geral/manuais.md)
 
-## Cadastro de Pessoas <a href="#pessoas" id="pessoas"></a>
+## <i class="fa-users">:users:</i> Cadastro de Pessoas <a href="#pessoas" id="pessoas"></a>
 
 * [O que é?](pessoas/o-que-e.md)
 * [Pesquisa de pessoas](pessoas/pesquisa/README.md)
@@ -41,13 +41,13 @@
 * [Encaminhamentos](pessoas/encaminhamentos.md)
 * [Anexos](pessoas/anexos.md)
 
-## Cadastros
+## <i class="fa-city">:city:</i> Cadastros
 
 * [Equipamentos](cadastros/consulta.md)
 * [Organizações](cadastros/organizacoes.md)
 * [Usuários](cadastros/usuarios.md)
 
-## Atendimentos
+## <i class="fa-bolt">:bolt:</i> Atendimentos
 
 * [Introdução](atendimentos/introducao/README.md)
   * [O que é?](atendimentos/introducao/o-que-e.md)
@@ -62,7 +62,7 @@
 * [Configurar Tipos de Atendimentos](atendimentos/configurar-tipos-de-atendimentos.md)
 * [Formulários Externos](atendimentos/formularios-externos.md)
 
-## Planejamento
+## <i class="fa-file-chart-column">:file-chart-column:</i> Planejamento
 
 * [SIAD-Planejamento](planejamento/siad-planejamento.md)
 * [SIAD-Projetos](planejamento/siad-projetos/README.md)
@@ -88,19 +88,19 @@
   * [Indicadores](planejamento/siad-projetos/indicadores.md)
   * [Anexos](planejamento/siad-projetos/anexos.md)
 
-## Transcidadania
+## <i class="fa-transgender">:transgender:</i> Transcidadania
 
 * [Introdução](transcidadania/introducao.md)
 * [Parte I — Configurações (perfil administrador)](transcidadania/parte-i-configuracoes-perfil-administrador.md)
 * [Parte II — Operação (perfil técnico)](transcidadania/parte-ii-operacao-perfil-tecnico.md)
 * [Parte III — Regras de Negócio](transcidadania/parte-iii-regras-de-negocio.md)
 
-## Programa Geração de Renda <a href="#geracao-renda" id="geracao-renda"></a>
+## <i class="fa-piggy-bank">:piggy-bank:</i> Programa Geração de Renda <a href="#geracao-renda" id="geracao-renda"></a>
 
 * [Introdução](geracao-renda/introducao.md)
 * [Manual](geracao-renda/manual.md)
 
-## Cidade Solidária
+## <i class="fa-truck-utensils">:truck-utensils:</i> Cidade Solidária
 
 * [Introdução](cidade-solidaria/introducao.md)
 * [Objetivos Gerais](cidade-solidaria/objetivos-gerais.md)
@@ -127,7 +127,7 @@
   * [Histórico de Remessas](cidade-solidaria/cadastro-de-remessas-sesana/historico-de-remessas.md)
   * [Pesquisa de Remessas](cidade-solidaria/cadastro-de-remessas-sesana/pesquisa-de-remessas.md)
 
-## SIAD Forms <a href="#forms" id="forms"></a>
+## <i class="fa-file-lines">:file-lines:</i> SIAD Forms <a href="#forms" id="forms"></a>
 
 * [Introdução](forms/introducao.md)
 * [Quando usar?](forms/quando-usar.md)
@@ -151,14 +151,14 @@
   * [Gerenciar Protocolos](forms/construcao-de-formularios-1/gerenciar-protocolos.md)
   * [Gerenciar Respostas](forms/construcao-de-formularios-1/gerenciar-respostas.md)
 
-## SIAD Benefícios <a href="#beneficios" id="beneficios"></a>
+## <i class="fa-person-shelter">:person-shelter:</i> SIAD Benefícios <a href="#beneficios" id="beneficios"></a>
 
 * [Introdução](beneficios/introducao.md)
 * [Parte I — Configuração (perfil gestor)](beneficios/parte-i-configuracao-perfil-gestor.md)
 * [Parte II — Operação (perfil técnico)](beneficios/parte-ii-operacao-perfil-tecnico.md)
 * [Parte III — Integração e Referências](beneficios/parte-iii-integracao-e-referencias.md)
 
-## Histórico de Versões
+## <i class="fa-calendar-clock">:calendar-clock:</i> Histórico de Versões
 
 * [Versão 8](historico-de-versoes/versao-8/README.md)
   * [Versão 8.0.0](historico-de-versoes/versao-8/versao-8.0.0.md)
@@ -174,6 +174,7 @@
   * [Versão 8.7.0](historico-de-versoes/versao-8/versao-8.7.0.md)
   * [Versão 8.7.1](historico-de-versoes/versao-8/versao-8.7.1.md)
   * [Versão 8.8.0](historico-de-versoes/versao-8/versao-8.8.0.md)
+  * [Versão 8.8.1](historico-de-versoes/versao-8/versao-8.8.1.md)
 * [Versão 7](historico-de-versoes/versao-7/README.md)
   * [Versão 7.0.0](historico-de-versoes/versao-7/versao-7.0.0.md)
   * [Versão 7.1.0](historico-de-versoes/versao-7/versao-7.1.0.md)
